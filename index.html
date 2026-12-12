@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#10132a" />
+    <meta name="description" content="Explore, collect quirky creatures, build your base and grow your Brainrot empire in HelpingHeartStealBrainrot." />
+    <title>HelpingHeartStealBrainrot</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-root"></div>
+      <div id="hud">
+        <header class="topbar">
+          <div class="brand"><span class="brand-mark">H</span><div><strong>HELPINGHEART</strong><small>STEAL BRAINROT</small></div></div>
+          <div class="wallet"><span>YOUR CASH</span><strong id="cash">$0</strong></div>
+        </header>
+        <section class="welcome"><span class="eyebrow">YOUR WORLD. YOUR RULES.</span><h1>Build your <em>Brainrot</em> empire.</h1><p>Explore the plaza, collect quirky creatures and bring them home.</p></section>
+        <div class="mission"><span class="mission-icon">✦</span><div><strong id="mission-title">Your adventure starts here</strong><small id="mission-text">Find a creature and walk close to collect it.</small></div></div>
+        <div class="bottom-ui">
+          <div class="inventory-panel"><div class="panel-heading"><span>YOUR COLLECTION</span><b id="count">0 / 8</b></div><div id="inventory" class="inventory"></div></div>
+          <div class="controls-hint"><span>WASD / ARROWS</span><span>MOVE</span><span>WALK NEAR A CREATURE TO COLLECT</span></div>
+        </div>
+        <div id="toast" role="status"></div>
+      </div>
+      <div id="mobile-controls"><button id="up" aria-label="Move forward">▲</button><div><button id="left" aria-label="Move left">◀</button><button id="down" aria-label="Move backward">▼</button><button id="right" aria-label="Move right">▶</button></div></div>
+      <div id="loading"><div class="loader"></div><strong>BUILDING YOUR WORLD</strong><small>Getting the plaza ready...</small></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
